@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Foodie - Your favourite food delivered fresh to your doorstep.">
+    <title>Foodie | Food Delivery App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="#home" class="logo">Foodie<span>.</span></a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#restaurants">Restaurants</a>
+                <a href="#offers">Offers</a>
+                <a href="#reviews">Reviews</a>
+            </nav>
+
+            <a href="#menu" class="btn">Order Now →</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <p class="tagline">GOOD FOOD. GOOD MOOD.</p>
+
+                    <h1>
+                        Your favourite food,
+                        <span>delivered with love.</span>
+                    </h1>
+
+                    <p class="description">
+                        Discover delicious meals from your favourite
+                        restaurants. Fresh, flavourful and delivered
+                        right to your doorstep.
+                    </p>
+
+                    <a href="#restaurants" class="btn">
+                        Explore Restaurants →
+                    </a>
+
+                    <div class="stats">
+                        <div>
+                            <h3>4.8/5</h3>
+                            <p>Customer Rating</p>
+                        </div>
+
+                        <div>
+                            <h3>30 min</h3>
+                            <p>Average Delivery</p>
+                        </div>
+
+                        <div>
+                            <h3>200+</h3>
+                            <p>Food Choices</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80"
+                        alt="A delicious variety of freshly prepared food">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section container">
+            <div>
+                <h3>Find Your Favourite Food</h3>
+                <p>Search by location or cuisine</p>
+            </div>
+
+            <form action="#restaurants" class="search-form">
+                <input
+                    type="text"
+                    placeholder="Enter your location"
+                    aria-label="Enter your location">
+
+                <select aria-label="Choose cuisine">
+                    <option>All Cuisines</option>
+                    <option>Indian</option>
+                    <option>Italian</option>
+                    <option>Chinese</option>
+                    <option>Fast Food</option>
+                </select>
+
+                <button type="submit" class="btn">Search</button>
+            </form>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="section container" id="categories">
+            <div class="section-heading">
+                <p class="tagline">EXPLORE OUR MENU</p>
+                <h2>What are you craving?</h2>
+            </div>
+
+            <div class="category-grid">
+
+                <article class="category-card">
+                    <span>🍕</span>
+                    <h3>Pizza</h3>
+                    <p>Cheesy and delicious</p>
+                </article>
+
+                <article class="category-card">
+                    <span>🍔</span>
+                    <h3>Burgers</h3>
+                    <p>Juicy favourites</p>
+                </article>
+
+                <article class="category-card">
+                    <span>🍣</span>
+                    <h3>Sushi</h3>
+                    <p>Fresh and flavourful</p>
+                </article>
+
+                <article class="category-card">
+                    <span>🍛</span>
+                    <h3>Indian</h3>
+                    <p>Traditional taste</p>
+                </article>
+
+                <article class="category-card">
+                    <span>🥗</span>
+                    <h3>Healthy</h3>
+                    <p>Fresh and nutritious</p>
+                </article>
+
+                <article class="category-card">
+                    <span>🍰</span>
+                    <h3>Desserts</h3>
+                    <p>Sweet happiness</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Restaurants Section -->
+        <section class="section light-bg" id="restaurants">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="tagline">HANDPICKED FOR YOU</p>
+                    <h2>Popular Restaurants</h2>
+                    <p>Discover the most loved restaurants near you.</p>
+                </div>
+
+                <div class="restaurant-grid">
+
+                    <article class="restaurant-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80"
+                            alt="Freshly baked pizza">
+
+                        <div class="card-content">
+                            <div class="card-heading">
+                                <h3>Crust & Co.</h3>
+                                <span class="rating">★ 4.8</span>
+                            </div>
+                            <p>Italian · Pizza</p>
+                            <div class="card-footer">
+                                <span>25-35 min</span>
+                                <span>₹₹ · 1.2 km</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80"
+                            alt="Delicious burger with fresh vegetables">
+
+                        <div class="card-content">
+                            <div class="card-heading">
+                                <h3>Bun Believe It</h3>
+                                <span class="rating">★ 4.7</span>
+                            </div>
+                            <p>American · Burgers</p>
+                            <div class="card-footer">
+                                <span>20-30 min</span>
+                                <span>₹ · 0.8 km</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80"
+                            alt="Fresh healthy salad bowl">
+
+                        <div class="card-content">
+                            <div class="card-heading">
+                                <h3>Green Bowl</h3>
+                                <span class="rating">★ 4.9</span>
+                            </div>
+                            <p>Healthy · Salads</p>
+                            <div class="card-footer">
+                                <span>20-25 min</span>
+                                <span>₹₹ · 1.5 km</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="restaurant-card">
+                        <img
+                            src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80"
+                            alt="Indian curry and traditional food">
+
+                        <div class="card-content">
+                            <div class="card-heading">
+                                <h3>Spice Stories</h3>
+                                <span class="rating">★ 4.6</span>
+                            </div>
+                            <p>Indian · Traditional Food</p>
+                            <div class="card-footer">
+                                <span>30-40 min</span>
+                                <span>₹ · 2.0 km</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Food Menu Section -->
+        <section class="section container" id="menu">
+            <div class="section-heading">
+                <p class="tagline">OUR SPECIALITIES</p>
+                <h2>Featured Food Menu</h2>
+            </div>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=700&q=80"
+                        alt="Classic Margherita Pizza">
+
+                    <div class="food-content">
+                        <div>
+                            <h3>Margherita Pizza</h3>
+                            <p>Tomato, basil and mozzarella</p>
+                        </div>
+                        <strong>₹249</strong>
+                    </div>
+
+                    <div class="food-footer">
+                        <span class="veg">●</span>
+                        <span>Classic Favourite</span>
+                        <a href="#contact" class="add-btn">+</a>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80"
+                        alt="Crispy vegetable burger">
+
+                    <div class="food-content">
+                        <div>
+                            <h3>Crispy Veg Burger</h3>
+                            <p>Crispy patty and fresh greens</p>
+                        </div>
+                        <strong>₹159</strong>
+                    </div>
+
+                    <div class="food-footer">
+                        <span class="veg">●</span>
+                        <span>Chef's Pick</span>
+                        <a href="#contact" class="add-btn">+</a>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=80"
+                        alt="Rainbow vegetable salad">
+
+                    <div class="food-content">
+                        <div>
+                            <h3>Rainbow Salad Bowl</h3>
+                            <p>Fresh vegetables and dressing</p>
+                        </div>
+                        <strong>₹199</strong>
+                    </div>
+
+                    <div class="food-footer">
+                        <span class="veg">●</span>
+                        <span>Healthy Choice</span>
+                        <a href="#contact" class="add-btn">+</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Offers Section -->
+        <section class="offer-section" id="offers">
+            <div class="container offer-content">
+
+                <div>
+                    <p class="tagline">A LITTLE TREAT FROM US</p>
+                    <h2>Good Food.<br>Better Deals.</h2>
+                    <p>Enjoy a special discount on your first order.</p>
+                    <a href="#restaurants" class="btn offer-btn">
+                        Explore Offers →
+                    </a>
+                </div>
+
+                <div class="coupon">
+                    <p>FIRST ORDER</p>
+                    <h2>30% OFF</h2>
+                    <p>Use code <strong>FOODIE30</strong></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="section container" id="reviews">
+            <div class="section-heading">
+                <p class="tagline">CUSTOMER LOVE</p>
+                <h2>What Our Customers Say</h2>
+            </div>
+
+            <div class="review-grid">
+
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "The food arrived warm and the ordering
+                        experience was so easy. My new favourite app!"
+                    </p>
+                    <h4>Simran K.</h4>
+                    <span>Foodie Customer</span>
+                </article>
+
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "So many amazing restaurants in one place.
+                        I always discover something new."
+                    </p>
+                    <h4>Arjun M.</h4>
+                    <span>Foodie Customer</span>
+                </article>
+
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>
+                        "Great food, affordable prices and
+                        super-fast delivery. Highly recommended!"
+                    </p>
+                    <h4>Priya R.</h4>
+                    <span>Foodie Customer</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter" id="contact">
+            <div class="container newsletter-content">
+                <div>
+                    <p class="tagline">THE GOOD FOOD CLUB</p>
+                    <h2>Get the Tasty Updates!</h2>
+                    <p>Subscribe for new restaurants and special offers.</p>
+                </div>
+
+                <form class="newsletter-form" action="#">
+                    <label for="email" class="visually-hidden">
+                        Email address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required>
+
+                    <button type="submit" class="btn">
+                        Subscribe →
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    Foodie<span>.</span>
+                </a>
+                <p>Making everyday meals<br>more delicious.</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h4>Explore</h4>
+                    <a href="#categories">Categories</a>
+                    <a href="#restaurants">Restaurants</a>
+                    <a href="#offers">Offers</a>
+                </div>
+
+                <div>
+                    <h4>Foodie</h4>
+                    <a href="#reviews">About Us</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#contact">Help Centre</a>
+                </div>
+
+                <div>
+                    <h4>Follow Us</h4>
+                    <a href="#contact">Instagram</a>
+                    <a href="#contact">Facebook</a>
+                    <a href="#contact">YouTube</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© 2026 Foodie. All rights reserved.</p>
+            <p>Made with love and good food.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
